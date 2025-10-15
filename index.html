@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Flavor Forward Magazine | October 2025</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        /* Custom font-family configuration for a clean, modern look */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fbee; /* Light Cream/Pale Green Background */
+        }
+        .text-green-brand { color: #16a34a; } /* Tailwind green-600 */
+        .bg-green-brand { background-color: #16a34a; }
+        .text-yellow-brand { color: #facc15; } /* Tailwind yellow-400 */
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Header / Masthead -->
+    <header class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Magazine Title (Masthead) -->
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-green-brand">
+                The Flavor Forward
+            </h1>
+            
+            <!-- Navigation/Metadata -->
+            <div class="flex items-center space-x-4 text-sm font-medium hidden sm:flex">
+                <span class="text-gray-500">October 2025 | $5.99</span>
+                <a href="#" class="text-green-brand hover:text-green-700 transition duration-150">Subscribe</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Grid -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- Column 1: Main Story Hero Section -->
+            <div class="lg:col-span-2 bg-white rounded-2xl shadow-xl overflow-hidden">
+                <!-- Main Story Headline Picture Placeholder -->
+                <div class="relative w-full h-80 sm:h-96">
+                    <img 
+                        src="https://placehold.co/1000x500/dcfce7/16a34a?text=Vibrant+Overhead+Meal+Shot" 
+                        alt="A vibrant overhead shot of a perfectly portioned healthy meal on a white plate" 
+                        class="w-full h-full object-cover"
+                        onerror="this.onerror=null; this.src='https://placehold.co/1000x500/dcfce7/16a34a?text=Healthy+Meal+Placeholder'"
+                    >
+                    <!-- Date Overlay -->
+                    <div class="absolute top-4 left-4 bg-yellow-brand text-yellow-800 font-bold px-3 py-1 rounded-full text-xs uppercase shadow-md">
+                        October Issue
+                    </div>
+                </div>
+
+                <div class="p-6 sm:p-8 lg:p-10">
+                    <!-- Main Story Headline -->
+                    <h2 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-4 text-gray-900">
+                        30-Minute Meals: The Art of Eating Healthy When You're Out of Time
+                    </h2>
+                    <p class="text-lg text-green-brand font-semibold mb-6">
+                        The ultimate guide to fast, fresh, and nutritious recipes that fit your busy life.
+                    </p>
+                    <a href="#" class="inline-block bg-green-brand hover:bg-green-700 text-white font-bold py-3 px-8 rounded-xl transition duration-300 transform hover:scale-105 shadow-lg">
+                        Read Full Story
+                    </a>
+                </div>
+            </div>
+
+            <!-- Column 2: Secondary Stories and Teasers -->
+            <div class="lg:col-span-1 space-y-6">
+                
+                <!-- Teaser Box -->
+                <div class="p-6 bg-yellow-100 border-l-4 border-yellow-brand rounded-xl shadow-md">
+                    <p class="font-bold text-lg text-yellow-800 mb-2">PLUS: Easy Meal Prep Hacks That Will Change Your Week</p>
+                    <p class="text-sm text-gray-600">Unlock strategies to save time and money with expert tips on batch cooking and storage.</p>
+                </div>
+                
+                <!-- 2nd Story -->
+                <div class="p-6 bg-white rounded-xl shadow-md border-t-4 border-green-brand">
+                    <h3 class="text-xl font-bold mb-2 hover:text-green-brand cursor-pointer transition duration-150">
+                        The Truth About Sugar Substitutes: What Your Doctor Won't Tell You
+                    </h3>
+                    <p class="text-sm text-gray-600">A deep dive into natural vs. artificial sweeteners and which ones truly benefit your health.</p>
+                </div>
+
+                <!-- 3rd Story -->
+                <div class="p-6 bg-white rounded-xl shadow-md border-t-4 border-green-brand">
+                    <h3 class="text-xl font-bold mb-2 hover:text-green-brand cursor-pointer transition duration-150">
+                        Power Smoothies: 5 Essential Recipes for Winter Immunity
+                    </h3>
+                    <p class="text-sm text-gray-600">Boost your defenses with delicious blends designed by nutritionists.</p>
+                </div>
+
+                <!-- 4th Story -->
+                <div class="p-6 bg-white rounded-xl shadow-md border-t-4 border-green-brand">
+                    <h3 class="text-xl font-bold mb-2 hover:text-green-brand cursor-pointer transition duration-150">
+                        Kitchen Tech Review: Is the Air Fryer Finally Obsolete?
+                    </h3>
+                    <p class="text-sm text-gray-600">We test the newest countertop appliances to see what's worth the counter space.</p>
+                </div>
+
+                <!-- Magazine Website Callout -->
+                <div class="p-6 bg-green-brand rounded-xl shadow-lg text-white text-center">
+                    <p class="text-lg font-semibold mb-1">Find More Recipes Online:</p>
+                    <p class="text-2xl font-extrabold tracking-wider">FlavorForwardMag.com</p>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center text-sm text-gray-400">
+                &copy; 2025 The Flavor Forward Magazine. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
